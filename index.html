@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blooming Stargazer Lily Bouquet</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="scene" aria-label="Animated blooming stargazer lily bouquet swaying in the breeze"></canvas>
+
+  <div class="hud" id="hud" role="region" aria-label="Animation controls">
+    <button type="button" class="hud-btn primary" id="replayBloomBtn" title="Replay blooming animation (Space)">
+      <span class="dot"></span>
+      Bloom Again
+    </button>
+
+    <label class="hud-control" for="bloomSlider">
+      <span>Bloom</span>
+      <input id="bloomSlider" type="range" min="0" max="1" step="0.005" value="0" />
+    </label>
+
+    <label class="hud-control" for="windSlider">
+      <span>Breeze</span>
+      <input id="windSlider" type="range" min="0" max="2" step="0.05" value="0.85" />
+    </label>
+
+    <button type="button" class="hud-btn subtle" id="toggleHudBtn" title="Hide controls (H)">
+      Hide UI
+    </button>
+  </div>
+
+  <button type="button" class="show-hud-pill hidden" id="showHudBtn" title="Show controls (H)">
+    Controls
+  </button>
+
+  <script defer src="textures.js"></script>
+  <script defer src="bouquet.js"></script>
+</body>
+</html>
